@@ -31,7 +31,7 @@ The `Whisper` models differ in size. From smallest to largest, they are `Whisper
 ```js
 //Here when declaring the model is where you can specify which Whisper model to use
 // WhisperBase is the default 
-speechToTextModel = await ml5.speechToText("Whisper"); 
+speechToTextModel = await ml5.speechToText("WhisperTiny"); 
 ```
 
 Each model takes a moment to download the first time you use it in your browser. After that it is cached, so later load times are much faster.
@@ -43,12 +43,11 @@ To transcribe a different language, set it when you create the model:
 ```js
 speechToTextModel = await ml5.speechToText("Whisper", {
   language: "French", // English is the default. You can switch to any supported language:
-  progress_callback: logProgress,
 });
 ```
 
 The `language` option tells the model which language it will hear. If you leave it out, it defaults to English.
-Note that Whisper processes audio in [30-second chunks](https://huggingface.co/openai/whisper-base), so longer recordings are handled in segments. 
+Note that Whisper processes audio in [30-second chunks](https://huggingface.co/openai/whisper-base), so longer recordings are handled in segments. For more details, see the full [reference page](https://docs.ml5js.org/#/reference/speech-to-text)
 
 ## Creative Implementation
 
