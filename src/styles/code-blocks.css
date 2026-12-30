@@ -1,23 +1,7 @@
-.post {
-  --color-bg-code: #f8f9fb;
-  --color-code-comment: #b2b9bb;
-  --color-code-boolean-number: #6092e3;
-  --color-code-punctuation: #525252;
-  --color-code-property: #83b91f;
-  --color-code-tag: #ca4db7;
-  --color-code-string: #b248cf;
-  --color-code-selector: #b04372;
-  --color-code-attr-name: #2b86db;
-  --color-code-entity-url: #22a2c9;
-  --color-code-attr-value: #7d77da;
-  --color-code-keyword: #453ae0;
-  --color-code-variable: #3d8fd1;
-}
-
 .post :not(pre) > code {
   background: var(--color-bg-code);
   border-radius: 2px;
-  color: var(--color-code-keyword);
+  color: var(--color-code-keyword-function);
   font-family: var(--font-monospace);
   font-size: 0.9rem;
   margin: 0 2px;
@@ -33,7 +17,7 @@
   box-shadow: 0 0 0 1px #e5e7eb;
   margin: 1.6rem 0;
   overflow: hidden;
-  padding: 2.6rem 0 1.4rem;
+  padding: 2.6rem 0;
   text-shadow: none;
 }
 
@@ -53,8 +37,8 @@
 }
 
 .post .code-copy-button {
-  background: #ec3865;
-  border: 1px solid #ec3865;
+  background: var(--color-text-p5);
+  border: 1px solid var(--color-text-p5);
   border-radius: 6px;
   color: #fff;
   cursor: pointer;
@@ -72,7 +56,7 @@
 
 .post .code-copy-button:hover {
   background: #fff;
-  color: #ec3865;
+  color: var(--color-text-p5);
 }
 
 .post .code-copy-button:focus-visible {
@@ -140,7 +124,7 @@
 }
 
 .post .comment-group-adjacent {
-  margin-top: 0.2rem;
+  margin-top: var(--comment-highlight-gap);
 }
 
 @media (max-width: 900px) {
@@ -183,23 +167,23 @@
 .post code .token.attr-value,
 .post code .token.control,
 .post code .token.directive,
-.post code .token.unit { color: var(--color-code-attr-value); }
+.post code .token.unit { color: var(--color-code-attr-value-control-directive-unit); }
 .post code .token.keyword,
-.post code .token.function { color: var(--color-code-keyword); }
+.post code .token.function { color: var(--color-code-keyword-function); }
 .post code .token.statement,
 .post code .token.regex,
-.post code .token.atrule { color: var(--color-code-entity-url); }
+.post code .token.atrule { color: var(--color-code-statement-regex-atrule); }
 .post code .token.placeholder,
-.post code .token.variable { color: var(--color-code-variable); }
+.post code .token.variable { color: var(--color-code-placeholder-variable); }
 .post code .token.custom-highlight {
-  color: var(--color-secondary);
+  color: var(--color-code-custom-highlight);
   font-weight: 600;
 }
 .post code .token.custom-highlight-1 {
-  color: var(--color-quaternary);
+  color: var(--color-code-custom-highlight-1);
   font-weight: 600;
 }
 .post code .token.custom-highlight-2 {
-  color: var(--color-tertiary);
+  color: var(--color-code-custom-highlight-2);
   font-weight: 600;
 }
