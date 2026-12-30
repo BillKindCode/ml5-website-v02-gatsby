@@ -36,6 +36,7 @@ Oh, and here's a great quote from this Wikipedia on
 You can also write code blocks here!
 
 ```js
+// {!1} Explain the next line of code.
 const saltyDuckEgg = "chinese preserved food product";
 ```
 

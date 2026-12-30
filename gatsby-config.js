@@ -60,7 +60,22 @@ module.exports = {
               rel: `noopener noreferrer`,
             },
           },
-          `gatsby-remark-prismjs`,
+          {
+            resolve: `gatsby-remark-prismjs`,
+            options: {
+              aliases: { js: `javascript` },
+              languageExtensions: [{
+                extend: `javascript`,
+                insertBefore: {
+                  keyword: {
+                    'custom-highlight': /\b(function|add|more)\b/,
+                    'custom-highlight-1': /\b(async|await|add|more)\b/,
+                    'custom-highlight-2': /\b(add|more)\b/,
+                  },
+                },
+              }],
+            },
+          },
         ],
       },
     },
