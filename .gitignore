@@ -9,3 +9,4 @@ __test__/
 
 # files
 .DS_Store
+__*
