@@ -5,7 +5,7 @@
 
 .post > header,
 .post > section {
-  max-width: 44rem;
+  max-width: 50rem;
   margin-left: auto;
   margin-right: auto;
 }
@@ -88,7 +88,7 @@
 }
 
 .post > section blockquote {
-  border-left: 4px solid #61fcff;
+  border-left: 4px solid var(--color-text-highlight);
   color: var(--color-text-light);
   font-style: italic;
   margin: 2rem 0;
@@ -136,24 +136,24 @@
 
 .post > section th,
 .post > section td {
-  border: 1px solid #ddd;
+  border: 1px solid var(--color-border);
   padding: 0.5rem 0.8rem;
   vertical-align: top;
 }
 
 .post > section th {
-  background: var(--color-bg-gray);
+  background: var(--color-table-header);
   color: var(--color-text-dark);
   text-align: left;
 }
 
 .post > section tr:nth-child(even) {
-  background: #fbfbfb;
+  background: var(--color-table-even);
 }
 
 .post > section hr {
   border: 0;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--color-border);
   margin: 3rem 0;
 }
 

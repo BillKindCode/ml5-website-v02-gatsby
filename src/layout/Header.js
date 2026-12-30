@@ -15,7 +15,7 @@ const Header = () => {
     navbarWide: {
       backgroundColor: "rgba(255, 255, 255, 0.5)",
       borderBottom: "none",
-      height: "var(--navbar-init-height)", // initial height. check global.css
+      height: "var(--navbar-init-height)", // initial height. check style-core.css
       transition: "height 0.3s ease",
     },
     navbarNarrow: {
