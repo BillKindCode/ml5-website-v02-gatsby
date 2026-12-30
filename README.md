@@ -68,6 +68,20 @@ ml5-website-v02-gatsby/
 
 4. Open [http://localhost:8000](http://localhost:8000) in your browser.
 
+### Annotated code blocks
+
+Blog posts support the same JavaScript comment annotations as the Docsify
+reference! Place `// {!N} Explanation` on its own line to highlight the next
+`N` lines and display the explanation beside them:
+
+````markdown
+```js
+// {!2} Load and use the model.
+const model = await ml5.imageClassifier("MobileNet");
+model.classify(image, gotResult);
+```
+````
+
 ## Contributing
 
 We welcome contributions!

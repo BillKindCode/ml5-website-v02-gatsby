@@ -4,12 +4,17 @@ import Layout from "../layout/Layout";
 import PostLayout from "../components/PostLayout";
 import Seo from "../components/seo";
 import Spacer from "../components/Spacer";
+import { setupCodeBlocks } from "../components/codeBlocks";
+import "../styles/blog-post.css";
 
 const PostTemplate = ({
   data: { previous, next, site, markdownRemark: post, allFile },
   location,
 }) => {
   const siteTitle = site.siteMetadata?.title || `Title`;
+  const contentRef = React.useRef(null);
+
+  React.useEffect(() => setupCodeBlocks(contentRef.current), [post.html]);
 
   const processDate = (date) => {
     if (date.includes(",")) {
@@ -75,9 +80,7 @@ const PostTemplate = ({
   return (
     <Layout>
       <PostLayout location={location} title={siteTitle}>
-        {/* apply this style somewhere else */}
         <article
-          style={{ maxWidth: "800px", margin: "0 auto" }}
           className="post"
           itemScope
           itemType="http://schema.org/CreativeWork"
@@ -94,6 +97,7 @@ const PostTemplate = ({
           <Spacer height="2rem" />
 
           <section
+            ref={contentRef}
             dangerouslySetInnerHTML={{ __html: post.html }}
             itemProp="description"
           />
